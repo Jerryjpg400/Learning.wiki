@@ -1,3 +1,3 @@
-Welcome to the Java_Stanford_Learning wiki!
-Fix BankAccount 
-Inside use withDraw method
+## Display Math formula
+
+1. use
